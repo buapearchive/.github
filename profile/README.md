@@ -1,4 +1,4 @@
-![](https://cdn.buape.com/buape_archive_banner_17_6.png)
+![](https://cdn.buape.com/logo-lab/buape-archive-banner-3-1.png)
 
 ## Welcome to Buape Archive
 
